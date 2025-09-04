@@ -1,0 +1,19 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing: border-box;
+   font-family: 'Poppins', sans-serif;
+}  
+.tit{
+   background-color: blanchedalmond;
+  
+}
+.tit a{
+    color: brown;
+    font-size: 200%;
+}
+
+.img img{
+  width: 100%;
+  height: 80%;
+}
